@@ -1,0 +1,28 @@
+[project]
+name = "friendgraph-backend"
+version = "1.0.0"
+description = "FriendGraph FastAPI backend for visual friend & relationship network management"
+requires-python = ">=3.12"
+dependencies = [
+    "alembic>=1.14.0",
+    "argon2-cffi>=23.1.0",
+    "boto3>=1.35.0",
+    "fastapi>=0.115.0",
+    "psycopg[binary]>=3.2.3",
+    "pydantic[email]>=2.9.0",
+    "pydantic-settings>=2.6.0",
+    "python-dotenv>=1.0.1",
+    "python-multipart>=0.0.17",
+    "sqlalchemy>=2.0.35",
+    "uvicorn[standard]>=0.32.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.27.2",
+    "pytest>=8.3.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
